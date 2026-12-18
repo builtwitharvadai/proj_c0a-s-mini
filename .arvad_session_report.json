@@ -1,0 +1,1 @@
+{"files_created": ["index.html"], "files_modified": [], "decisions": [{"what": "Created minimal plain HTML5 page", "why": "Spec requires only doctype, html lang, meta charset, title and h1 with no CSS/JS/external refs"}], "tools_used": ["Read", "Write"]}
